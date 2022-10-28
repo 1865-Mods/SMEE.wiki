@@ -6,11 +6,11 @@ Some features will Include the Magic Point System, Shield system, and a Money St
 This mod is heavily Inspired By Mario and Fortnite
 Features and Items from other sources such as the Cubes (3 variations) from Fortnite and Coin boxes from Mario
 
-**
+***
 
 This mod can be used for any mod that is compatible with this mod.
 Unfortunately, due to obvious reasons, I will not publish the mod to curseforge or any other 3rd party websites.
 
-**
+***
 **Please Read!**
 This mod requires GeckoLib in order to run the mod, otherwise the mod will not work.
