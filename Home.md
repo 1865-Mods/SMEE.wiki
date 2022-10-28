@@ -3,7 +3,8 @@
 Universal Adventures (Formally known as 'SMEE') Is a multi-themed mod that you can build, create, and explore with this new adventure.
 Some blocks, items, features, entities and mobs were not originated from Vanilla Minecraft or even the mod itself.
 Some features will Include the Magic Point System, Shield system, and a Money Storage System.
-Features and Items from other sources such as the Cube from fortnite (3 variations)
+This mod is heavily Inspired By Mario and Fortnite
+Features and Items from other sources such as the Cubes (3 variations) from Fortnite and Coin boxes from Mario
 
 ***
 
