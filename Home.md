@@ -1,4 +1,5 @@
 ![new logo](https://user-images.githubusercontent.com/73761886/198707031-253bd8d7-feac-49e2-b298-14886de5bc54.png)
+
 Universal Adventures (Formally known as 'SMEE') Is a multi-themed mod that you can build, create, and explore with this new adventure.
 Some blocks, items, features, entities and mobs were not originated from Vanilla Minecraft or even the mod itself.
 Some features will Include the Magic Point System, Shield system, and a Money Storage System.
