@@ -19,34 +19,36 @@ Changelog 1.5.0
 * added 2 hidden advancements
 * other bugfixes and improvements
 
+***
+
 Version 1.3.10 (Minecraft 1.18.2) SMEE (Forge) Changelog:
- Made Cubes Bouncy (Not Explosive)
- Added Zinc, Galvanized Quartz, Uranium (Both Exposed and Contained), etc
- Removed Copper Ingots and Blocks
- Added some deepslate variant ores.
- Star Blocks can generate in deepslate levels
- Wizards drop elemental orbs and Magic Dust
- Change Cube Sounds
- fixed hit box for donut blocks
- Updated to 1.18.2
- Slimes are vulnerable to Ice attacks
- Updated glow textures for Shadow Zombies
- Made Blue Cubes Bouncy
- Fixed Crash while Wind Master shooting multiple projectiles, and shot more than 500 at the same time
- Cube Swords have new sounds
- Made Generators universal
- Coin Blocks, Brick Blocks and Coin Counter Blocks can now be activated by projectiles
- added niter and sulfur
- upright spikes alternate direction
- mystery boxes are a lot more easier to craft
- fix loot pool for crazy mystery boxes
- Added OP Experience Cubes
- Added Upgrade Table
- Command Arguments Added
- Some commands removed
- Purple Cubes now have particle effects after structure animation.
- Cubes can crush mobs and players (Insta-kill)
- Blue Cubes can only give you shield when being bounced
- Super Leaves has two options
- Villagers Can now trade with SMEE Blocks, Items, Coins and Emeralds
- More Tweaks and Small Changes
+*  Made Cubes Bouncy (Not Explosive)
+*  Added Zinc, Galvanized Quartz, Uranium (Both Exposed and Contained), etc
+*  Removed Copper Ingots and Blocks
+*  Added some deepslate variant ores.
+*  Star Blocks can generate in deepslate levels
+*  Wizards drop elemental orbs and Magic Dust
+*  Change Cube Sounds
+*  fixed hit box for donut blocks
+*  Updated to 1.18.2
+*  Slimes are vulnerable to Ice attacks
+*  Updated glow textures for Shadow Zombies
+*  Made Blue Cubes Bouncy
+*  Fixed Crash while Wind Master shooting multiple projectiles, and shot more than 500 at the same time
+*  Cube Swords have new sounds
+*  Made Generators universal
+*  Coin Blocks, Brick Blocks and Coin Counter Blocks can now be activated by projectiles
+*  added niter and sulfur
+*  upright spikes alternate direction
+*  mystery boxes are a lot more easier to craft
+*  fix loot pool for crazy mystery boxes
+*  Added OP Experience Cubes
+*  Added Upgrade Table
+*  Command Arguments Added
+*  Some commands removed
+*  Purple Cubes now have particle effects after structure animation.
+*  Cubes can crush mobs and players (Insta-kill)
+*  Blue Cubes can only give you shield when being bounced
+*  Super Leaves has two options
+*  Villagers Can now trade with SMEE Blocks, Items, Coins and Emeralds
+*  More Tweaks and Small Changes
