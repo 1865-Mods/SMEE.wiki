@@ -1,1 +1,1 @@
-Download:
+Download Link: https://github.com/1865-Mods/SMEE/tree/v3/download
