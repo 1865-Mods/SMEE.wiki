@@ -1,3 +1,11 @@
+Changelog 1.5.1
+* Added Boo (Item)
+* Added Magic Wands and Jack O Lantern Wands
+* Added Wicked Witch
+* [Bugfix] Food items don't break blocks
+
+***
+
 Changelog 1.5.0
 * [bugfix] food items won't destroy blocks
 * Added Shells
