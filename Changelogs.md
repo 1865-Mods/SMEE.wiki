@@ -1,3 +1,17 @@
+Changelog 1.6
+upcoming release
+* Changed boost panel textures
+* Some particles fade out
+* Skill Counter is now capped to 500 (due to balancing issues)
+* More balancing changes to the skill tree
+* Skill Coins and Regular Coins collectable entities
+* Star Powerups can now hurt mobs and players
+* Skill Coins spawn slightly more often
+* Added Option to get 1-up mushrooms (cost 100 coins) or totems (cost 1000 coins)
+* Other bugs and minor improvements
+
+***
+
 Changelog 1.5.1
 * Added Boo (Item)
 * Added Magic Wands and Jack O Lantern Wands
