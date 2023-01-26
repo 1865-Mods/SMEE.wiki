@@ -1,10 +1,22 @@
+Changelog 1.7 (Upcoming Release)
+
+* Storm Elementals now spawn in appropriate places
+* Fixed Low Gravity
+* Fake Mystery Boxes are now Deprecated, but not removed
+* Item Boxes are now Entities
+* Added a new boss
+* Changed Textures for Cube Blocks
+* Added Cube Golems and Cube Wraiths (Purple and Gold)
+* Other Fixes and Improvements
+
 Changelog 1.6
-upcoming release
+
+* Added Boost, Glider, and normal Ramps
 * Changed boost panel textures
 * Some particles fade out
 * Skill Counter is now capped to 500 (due to balancing issues)
 * More balancing changes to the skill tree
-* Skill Coins and Regular Coins collectable entities
+* Skill Coins and Regular Coins are now collectable entities
 * Star Powerups can now hurt mobs and players
 * Skill Coins spawn slightly more often
 * Added Option to get 1-up mushrooms (cost 100 coins) or totems (cost 1000 coins)
