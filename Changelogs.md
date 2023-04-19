@@ -1,4 +1,19 @@
-Changelog 1.7 (Upcoming Release)
+Changelog 1.8 (Upcoming Release)
+* Changed Model And textures on some blocks
+* Changed Mob Spawning on Cube Spawners
+* Added a new gamerule Cube POI and marked it as Beta
+* Added new skill: Orbital strike, Rainbow Collateral
+* Added some new sounds
+* Added Titanium
+* Changed some recipe
+* Fixed shield making you invincible for 20 hits with any weapon
+* Added Shield Break Recoil Damage Feature
+* Fixed Cube Queen animation bug
+* Fixed Frostbite effect overriding Ice Resistance
+* Entities that have health 100 or higher will drop 3+ skill coins
+* Other Bug Fixes and Small Changes
+
+Changelog 1.7
 
 * Storm Elementals now spawn in appropriate places
 * Fixed Low Gravity
