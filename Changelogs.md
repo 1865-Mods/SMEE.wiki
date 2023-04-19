@@ -13,6 +13,8 @@ Changelog 1.8 (Upcoming Release)
 * Entities that have health 100 or higher will drop 3+ skill coins
 * Other Bug Fixes and Small Changes
 
+***
+
 Changelog 1.7
 
 * Storm Elementals now spawn in appropriate places
@@ -23,6 +25,8 @@ Changelog 1.7
 * Changed Textures for Cube Blocks
 * Added Cube Golems and Cube Wraiths (Purple and Gold)
 * Other Fixes and Improvements
+
+***
 
 Changelog 1.6
 
