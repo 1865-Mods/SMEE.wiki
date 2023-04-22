@@ -1,4 +1,9 @@
-Changelog 1.8 (Upcoming Release)
+Changelog 1.8.1 (Upcoming Release)
+* Fixed Water Zombies Failing to spawn and spamming through consoles.
+* Changed the font colors for Mana, Shield, and Coins
+* Other minor Changes and Bugfixes
+
+Changelog 1.8
 * Changed Model And textures on some blocks
 * Changed Mob Spawning on Cube Spawners
 * Added a new gamerule Cube POI and marked it as Beta
@@ -6,7 +11,7 @@ Changelog 1.8 (Upcoming Release)
 * Added some new sounds
 * Added Titanium
 * Changed some recipe
-* Fixed shield making you invincible for 20 hits with any weapon
+* Fixed shield making you invincible for 20 hits with any weapon and taking shield damage while having invincibility Frames.
 * Added Shield Break Recoil Damage Feature
 * Fixed Cube Queen animation bug
 * Fixed Frostbite effect overriding Ice Resistance
