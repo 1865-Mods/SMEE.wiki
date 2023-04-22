@@ -3,6 +3,8 @@ Changelog 1.8.1 (Upcoming Release)
 * Changed the font colors for Mana, Shield, and Coins
 * Other minor Changes and Bugfixes
 
+***
+
 Changelog 1.8
 * Changed Model And textures on some blocks
 * Changed Mob Spawning on Cube Spawners
