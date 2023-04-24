@@ -1,6 +1,9 @@
 Changelog 1.8.1 (Upcoming Release)
 * Fixed Water Zombies Failing to spawn and spamming through consoles.
 * Changed the font colors for Mana, Shield, and Coins
+* Added Life Counter
+* Revert Current Biped Zombie Models to Zombie Models
+* Fixed Rainbow Collateral killing players instantly
 * Other minor Changes and Bugfixes
 
 ***
