@@ -1,3 +1,13 @@
+Changelog 1.8.2
+* Fixed Blinking Life Counter
+* Improved Loot Pool for some mobs
+* Skill Damage to players are now disabled
+* Nerfed Rainbow Collateral
+* Fixed Orbital Cannon making loud motor powering down sounds
+* Other Bugfixes and Improvements.
+
+***
+
 Changelog 1.8.1
 * Fixed Water Zombies Failing to spawn and spamming through consoles.
 * Changed the font colors for Mana, Shield, and Coins
