@@ -1,3 +1,12 @@
+Changelog 1.8.3
+* Added More Familiar Sounds
+* Added a new coin block
+* Added Game Rule Dependent Death noise
+* Tweaked on Elemental Foods
+* Other small bugfixes, Changes, and Improvements
+
+***
+
 Changelog 1.8.2
 * Fixed Blinking Life Counter
 * Improved Loot Pool for some mobs
