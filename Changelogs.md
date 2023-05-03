@@ -1,5 +1,5 @@
 Changelog 1.8.4
-* Supports 1.19.2
+* Now Supports 1.19.2
 * Fixed Green Shells destroying items
 * Some More Changes
 
