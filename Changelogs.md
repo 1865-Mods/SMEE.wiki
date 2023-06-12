@@ -1,3 +1,26 @@
+Changelog [Beta 2] 1.9
+* Fixed Star Particles gone crazy when stepping on Rainbow Road
+* Added some more Deepslate Ores
+* Added Rainbow Zombies
+* Added Rainbow Skeletons
+* Added Elemental Skeletons
+
+Changelog 1.8.5 - [Beta 1] 1.9
+* several ores are now Universal to all dimensions that has Stone or Deepslate blocks and lowered the chance for 'cascading chunks' to occur
+* Added some missing Deepslate ores
+* Added Super Weapons
+* Renamed Soul Piece into Soul Dust
+* [fix] Mystery Boxes are too easy to craft
+* [Fix] Generators are too easy to craft
+* Added Master Chips and Generator Chips.
+* Most ores now have a smoother transition with deepslate layer
+* Added Ancient Artifacts (Which can be crafted into Ancient Debris)
+* Changed some Ore Loot Pools
+* Rainbow Road Blocks will chime and entities will emit star particles when standing
+* Ore Clusters are now a new feature and made all clusters rarer
+* Marked 1.9.x the Last Release of 1.18.x
+* Fixed Other Minor Features and Bugs
+
 Changelog 1.8.4
 * Now Supports 1.19.2
 * Fixed Green Shells destroying items
