@@ -5,6 +5,8 @@ Changelog [Beta 2] 1.9
 * Added Rainbow Skeletons
 * Added Elemental Skeletons
 
+***
+
 Changelog 1.8.5 - [Beta 1] 1.9
 * several ores are now Universal to all dimensions that has Stone or Deepslate blocks and lowered the chance for 'cascading chunks' to occur
 * Added some missing Deepslate ores
@@ -20,6 +22,8 @@ Changelog 1.8.5 - [Beta 1] 1.9
 * Ore Clusters are now a new feature and made all clusters rarer
 * Marked 1.9.x the Last Release of 1.18.x
 * Fixed Other Minor Features and Bugs
+
+***
 
 Changelog 1.8.4
 * Now Supports 1.19.2
