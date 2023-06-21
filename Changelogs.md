@@ -1,9 +1,20 @@
+Changelog [Beta 3] 1.9
+* Added Fallen Stars
+* Greatly Improved Ore Spawns
+* Added All Elemental Cube Golems
+* Added Red Cube Golems
+* Changed Fake Item Box Particles from Purple to Red
+* Added Tree Golems
+* Fixed Occasional Crash when Pyromancers uses a Flamethrower Spell
+* Other Bugfixes and Minor New Features
+
+***
+
 Changelog [Beta 2] 1.9
 * Fixed Star Particles gone crazy when stepping on Rainbow Road
 * Added some more Deepslate Ores
-* Added Rainbow Zombies
-* Added Rainbow Skeletons
-* Added Elemental Skeletons
+* Other Minor Bugs and Tweaks
+* Added Ice Cube Golems
 
 ***
 
