@@ -11,7 +11,7 @@ Changelog [Beta 4] 1.9 - Pre-Release 1
 * Skill Coins are more valuable
 * Other minor bugfixes and changes
 
-**
+***
 
 Changelog [Beta 3] 1.9
 * Added Fallen Stars
