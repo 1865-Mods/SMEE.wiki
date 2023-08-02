@@ -1,3 +1,18 @@
+Changelog [Beta 4] 1.9 - Pre-Release 1
+* Added Warp Pipes
+* Improved Skill Tree and stat trees
+* Added Prestige
+* Added Checkpoint Flags
+* Added Ice Donuts
+* Added Ores, generators and some tools: Pyrite, Plutonium, Francium, Sodium, Nickel and Tungsten
+* Nerfed cube queen
+* Changed Recipes for mystery dusts
+* Added a few more coins (Ruby/Red, Diamond/Blue, and Crystal/Purple)
+* Skill Coins are more valuable
+* Other minor bugfixes and changes
+
+**
+
 Changelog [Beta 3] 1.9
 * Added Fallen Stars
 * Greatly Improved Ore Spawns
@@ -11,7 +26,7 @@ Changelog [Beta 3] 1.9
 ***
 
 Changelog [Beta 2] 1.9
-* Fixed Star Particles gone crazy when stepping on Rainbow Road
+* Fixed Star Particles going crazy when stepping on Rainbow Road
 * Added some more Deepslate Ores
 * Other Minor Bugs and Tweaks
 * Added Ice Cube Golems
