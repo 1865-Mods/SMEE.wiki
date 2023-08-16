@@ -4,6 +4,7 @@ Changelog 1.9 (Pre 1.1-2.1)
 * All animals are now unharmed by skill powers
 * Nerfed the cube queen boss
 * Added a few more different coins (some coins are more valuable)
+* Added a Recipe for Magnetic Armor
 * Other Bugfixes and Improvements
 
 ***
