@@ -1,3 +1,13 @@
+Changelog 1.9 (Pre 1.1-2.1)
+* Greatly Improved Magnetic Items
+* Improved Skill Point System
+* All animals are now unharmed by skill powers
+* Nerfed the cube queen boss
+* Added a few more different coins (some coins are more valuable)
+* Other Bugfixes and Improvements
+
+***
+
 Changelog [Beta 4] 1.9 - Pre-Release 1
 * Added Warp Pipes
 * Improved Skill Tree and stat trees
