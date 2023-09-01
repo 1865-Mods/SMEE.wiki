@@ -13,3 +13,5 @@ Unfortunately, due to obvious legal reasons, I will not publish this mod to Curs
 ***
 **Please Read!**
 This mod requires GeckoLib in order to run the mod, otherwise the mod will not work.
+
+Latest Versions of 1.18.2 and up will not be in here.
